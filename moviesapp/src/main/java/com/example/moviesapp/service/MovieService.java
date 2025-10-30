@@ -36,7 +36,7 @@ public class MovieService {
             movie.setDirector(updatedMovie.getDirector());
             movie.setBoxOfficeCollection(updatedMovie.getBoxOfficeCollection());
             return movieRepository.save(movie);
-        }).orElseThrow(() -> new RuntimeException("Movie not found"));
+        }).orElseThrow(() -> new RuntimeException("Didn't find the movie"));
     }
 
     public void deleteMovie(Long id) {
